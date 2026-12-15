@@ -1,6 +1,6 @@
 # 🌐 ImmTelecom - 一线IEPL专线机场
 
-> **更新月日：1205**
+> **更新月日：1215**
 
 **[ 👉 点击此处：前往 ImmTelecom 官方注册地址](https://immtele.com/aff.php?aff=2221)**
 
