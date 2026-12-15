@@ -20,20 +20,20 @@
 * **官网：** [ImmTelecom - Register](https://immtele.com/aff.php?aff=2221)
 * **我的邀请码：** [https://dub.sh/MtfccgM](https://dub.sh/MtfccgM)
 * **行业地位：** **Nexitally 奶昔的分站之一**，同款 **IEPL/IPLC 专线**架构。**境内 BGP 入口 + 多省原生入口**，**Anycast** 任拨技术，无视高峰波动，**稳定性更佳**，特殊时期也稳。
-* **博客评测：** [【一线】ImmTelecom 专线机场](https://travisblog.qzz.io/article/immtelecom-review)
+* 🎁 最新优惠码与测速见博客评测：[【一线】ImmTelecom 专线机场](https://travisblog.qzz.io/article/immtelecom-review)
 
 ---
 
 ### ⚡ 技术规格与优势
 * **顶级线路：** 采用 **IEPL/IPLC 专线**，境内 **BGP 入口 + 多省原生入口**，**Anycast** 任拨技术，无视高峰波动。
-* **协议支持：** **AnyTLS** 与 **Shadowsocks**，完美适配 Clash Meta、Shadowrocket、Quantumult (X) 等主流客户端。
+* **协议支持：** **AnyTLS**，完美适配 Clash Meta、Shadowrocket、Quantumult (X) 等主流客户端。
 * **纯净落地：** 多地区**家宽（住宅）纯净 IP**节点，流媒体解锁和 AI 工具都能用。
 * **用途：** 下载、追剧、AI、学业、办公都够用。
 
 ---
 
 ### 💰 套餐详情
-• 全面支持 **AnyTLS** 与 **Shadowsocks**，完美适配 Clash Meta、Shadowrocket、Quantumult (X) 等主流客户端。
+• 全面支持 **AnyTLS**，完美适配 Clash Meta、Shadowrocket、Quantumult (X) 等主流客户端。
 • 下载、追剧、AI、学业、办公都够用。
 • 具体套餐以官网为准。
 
