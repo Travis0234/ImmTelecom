@@ -42,23 +42,17 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测-联通](https://www.duyaoss.com/uploaded/20261105_6aec6fecb6279.jpg)
+![测速实测-联通](images/immtelecom-speed-unicom.jpg)
 
-![测速实测-电信](https://www.duyaoss.com/uploaded/20261105_6aec701d4a0da.jpg)
+![测速实测-电信](images/immtelecom-speed-telecom.jpg)
 
-![测速实测-移动](https://www.duyaoss.com/uploaded/20261105_6aec7049c429e.jpg)
+![测速实测-移动](images/immtelecom-speed-mobile.jpg)
 
-测速数据（VPSKnow 2026-07-14，上海电信，美国节点，单次测试）：Cloudflare 测速 37.15Mbps 下 / 2.27Mbps 上 / 217ms；Speedtest 92.92Mbps 下 / 84.06Mbps 上 / Ping 151ms；YouTube 4K60 连接速度约 101Mbps。另有来源自称晚高峰 740–885Mbps，但那是来源自称，不要当定论。
+测速图来源：毒药
 
-#### 2. 流媒体解锁报告
+#### 2. 节点链路分析
 
-流媒体解锁（VPSKnow 2026-07-14 单次实测，美国节点）：ChatGPT、Claude、Netflix、Disney+、Prime Video、Spotify、TikTok、YouTube Premium ✅；Gemini、Bahamut、哔哩哔哩港澳台 ❌。注：Gemini 在另两处说法中有冲突，此处以 VPSKnow 的实测为准，存疑。
-
-#### 3. 节点链路分析
-
-![节点分析](https://www.duyaoss.com/uploaded/20261105_6aec706664fa0.png)
-
-测速图/数据来源：DuyaoSS、VPSKnow。
+![节点分析](images/immtelecom-node.jpg)
 
 ---
 
