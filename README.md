@@ -52,7 +52,9 @@
 
 #### 2. 节点链路分析
 
-![节点分析](images/immtelecom-node.jpg)
+![节点分析](images/immtelecom-node.png)
+
+拓扑图来源：毒药
 
 ---
 
