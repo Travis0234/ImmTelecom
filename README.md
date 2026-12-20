@@ -18,8 +18,8 @@
 ### 📖 品牌介绍
 * **官方名称：** ImmTelecom
 * **官网：** [官网](https://immtele.com/aff.php?aff=2221)
-* **邀请码：** [https://dub.sh/MtfccgM](https://dub.sh/MtfccgM)
-* **备用链接：** [备用链接](https://go.travisbreaker34.dpdns.org/immtelecom)
+* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/immtelecom)
+* **备用链接：** [备用链接](https://dub.sh/MtfccgM)
 * **行业地位：** **Nexitally 奶昔的分站之一**，同款 **IEPL/IPLC 专线**架构。**境内 BGP 入口 + 多省原生入口**，**Anycast** 任拨技术，无视高峰波动，**稳定性更佳**，特殊时期也稳。
 * 🎁 最新优惠码与测速见博客评测：[【一线】ImmTelecom 专线机场](https://travisblog.qzz.io/article/immtelecom-review)
 
@@ -64,6 +64,6 @@
 2. 根据您的设备下载对应客户端（Clash Meta / Shadowrocket / Quantumult (X) 等）。
 3. 导入订阅链接，享受极致专线体验！
 
-想要更稳的顶级专线，可以试试 [Nexitally 奶昔机场官网邀请入口](https://dub.sh/2T7RxaI)。
+想要更稳的顶级专线，可以试试 [Nexitally 奶昔机场官网邀请入口](https://go.travisbreaker34.dpdns.org/nexitally)。
 
 > ☕ 如果这份内容对你有帮助，欢迎支持作者：USDT（TRON）`TQMFY25uEg9BRzAwT1sa5gYKwXNN9gUpA2`
